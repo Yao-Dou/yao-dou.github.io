@@ -14,7 +14,7 @@ I am a Member of Technical Staff at [SpaceXAI](https://x.ai/){:target="_blank"},
 
 I earned my Ph.D. from Georgia Tech at age 25, advised by [Prof. Wei Xu](https://cocoxu.github.io/){:target="_blank"}. I received my B.S. from the University of Washington, where I was advised by [Prof. Yejin Choi](https://homes.cs.washington.edu/~yejin/){:target="_blank"}.
 
-My Ph.D. research focused on evaluating large language models on hard-to-evaluate tasks. I developed learned evaluation metrics, fine-grained evaluation methods, user simulators for multi-turn evaluation, and long-context evaluation with checklists and agents. I also explored applying LLMs to real-world problems such as measuring and protecting user privacy on social media.
+I’m broadly interested in LLM evaluation, alignment, and behavior. My Ph.D. research focused on developing fine-grained, multi-turn, and long-context evaluation methods.
 
 ## Representative Work
 
